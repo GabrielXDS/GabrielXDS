@@ -4,6 +4,19 @@ Desenvolvedor de software formado em **Análise e Desenvolvimento de Sistemas** 
 
 Gosto de transformar problemas reais em software utilizável. Meu foco atual está em **Android/Kotlin**, backend, integração em tempo real e aplicações full stack, sempre buscando melhorar arquitetura, confiabilidade, testes e experiência de uso.
 
+## DevOps & Infrastructure
+
+Laboratorios praticos de automacao, entrega de software, observabilidade e seguranca. Os workflows publicos registram os resultados reais dos testes.
+
+| Project | Focus | CI |
+|---|---|---|
+| [Observability lab](https://github.com/GabrielXDS/devops-observability-lab) | Docker, Prometheus, Grafana, CI/CD | [![CI](https://github.com/GabrielXDS/devops-observability-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/GabrielXDS/devops-observability-lab/actions) |
+| [Linux automation](https://github.com/GabrielXDS/linux-infrastructure-automation) | Ansible, Nginx, idempotence | [![CI](https://github.com/GabrielXDS/linux-infrastructure-automation/actions/workflows/ci.yml/badge.svg)](https://github.com/GabrielXDS/linux-infrastructure-automation/actions) |
+| [Kubernetes deployment](https://github.com/GabrielXDS/kubernetes-deployment-lab) | Helm, probes, rollout and rollback | [![CI](https://github.com/GabrielXDS/kubernetes-deployment-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/GabrielXDS/kubernetes-deployment-lab/actions) |
+| [Secure delivery](https://github.com/GabrielXDS/secure-delivery-pipeline) | Trivy, SBOM, security gates | [![CI](https://github.com/GabrielXDS/secure-delivery-pipeline/actions/workflows/ci.yml/badge.svg)](https://github.com/GabrielXDS/secure-delivery-pipeline/actions) |
+| [Exchange infrastructure](https://github.com/GabrielXDS/exchange-infrastructure-lab) | PostgreSQL, Redis, recovery tests | [![CI](https://github.com/GabrielXDS/exchange-infrastructure-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/GabrielXDS/exchange-infrastructure-lab/actions) |
+
+
 ## Projetos em destaque
 
 ### [OPERIS](https://github.com/GabrielXDS/OPERIS)
