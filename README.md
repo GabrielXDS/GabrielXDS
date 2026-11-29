@@ -6,16 +6,15 @@ Gosto de transformar problemas reais em software utilizável. Meu foco atual est
 
 ## DevOps & Infrastructure
 
-Laboratorios praticos de automacao, entrega de software, observabilidade e seguranca. Os workflows publicos registram os resultados reais dos testes.
+Laboratórios práticos de automação, entrega de software, observabilidade e segurança. Os workflows públicos registram os resultados reais dos testes.
 
-| Project | Focus | CI |
+| Projeto | Tecnologias e foco | CI |
 |---|---|---|
 | [Observability lab](https://github.com/GabrielXDS/devops-observability-lab) | Docker, Prometheus, Grafana, CI/CD | [![CI](https://github.com/GabrielXDS/devops-observability-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/GabrielXDS/devops-observability-lab/actions) |
 | [Linux automation](https://github.com/GabrielXDS/linux-infrastructure-automation) | Ansible, Nginx, idempotence | [![CI](https://github.com/GabrielXDS/linux-infrastructure-automation/actions/workflows/ci.yml/badge.svg)](https://github.com/GabrielXDS/linux-infrastructure-automation/actions) |
 | [Kubernetes deployment](https://github.com/GabrielXDS/kubernetes-deployment-lab) | Helm, probes, rollout and rollback | [![CI](https://github.com/GabrielXDS/kubernetes-deployment-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/GabrielXDS/kubernetes-deployment-lab/actions) |
 | [Secure delivery](https://github.com/GabrielXDS/secure-delivery-pipeline) | Trivy, SBOM, security gates | [![CI](https://github.com/GabrielXDS/secure-delivery-pipeline/actions/workflows/ci.yml/badge.svg)](https://github.com/GabrielXDS/secure-delivery-pipeline/actions) |
 | [Exchange infrastructure](https://github.com/GabrielXDS/exchange-infrastructure-lab) | PostgreSQL, Redis, recovery tests | [![CI](https://github.com/GabrielXDS/exchange-infrastructure-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/GabrielXDS/exchange-infrastructure-lab/actions) |
-
 
 ## Projetos em destaque
 
@@ -45,6 +44,7 @@ Protótipo front-end de e-commerce com catálogo de produtos e carrinho de compr
 **Frontend:** React, TypeScript, JavaScript, HTML e CSS  
 **Dados e cloud:** Firebase, Firestore, SQLite e MySQL  
 **Tempo real:** LiveKit, WebRTC e FCM  
+**DevOps (laboratórios):** Docker, GitHub Actions, Ansible, Kubernetes, Helm, Prometheus, Grafana e Trivy
 **Ferramentas:** Git, GitHub, Android Studio, VS Code e Postman
 
 ## Atualmente
