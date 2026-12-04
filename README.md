@@ -1,6 +1,6 @@
 # Gabriel Ximenes
 
-Desenvolvedor de software formado em **Análise e Desenvolvimento de Sistemas** e pós-graduando em **Segurança e Defesa Cibernética**.
+Desenvolvedor de software formado em **Análise e Desenvolvimento de Sistemas** e cursando pós-graduação em **Segurança da Informação**.
 
 Gosto de transformar problemas reais em software utilizável. Meu foco atual está em **Android/Kotlin**, backend, integração em tempo real e aplicações full stack, sempre buscando melhorar arquitetura, confiabilidade, testes e experiência de uso.
 
